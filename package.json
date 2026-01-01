@@ -1,0 +1,46 @@
+{
+  "name": "@jutech-devs/universal-ai",
+  "version": "1.0.0",
+  "description": "Universal AI SDK supporting multiple providers like OpenAI, Anthropic, Google, and more",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "rollup -c",
+    "dev": "rollup -c -w",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "openai",
+    "anthropic",
+    "google",
+    "claude",
+    "gpt",
+    "gemini",
+    "llm",
+    "chat",
+    "completion",
+    "streaming",
+    "react",
+    "hooks",
+    "typescript"
+  ],
+  "author": "JuTech Devs",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^15.3.1",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/react": "^18.3.27",
+    "rollup": "^4.54.0",
+    "tslib": "^2.8.1",
+    "typescript": "^5.9.3"
+  }
+}
